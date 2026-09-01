@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node server.js",
-    "build": "next build",
-    "start": "node server.js",
+    "dev": "node init && node server.js",
+    "build": "node init && next build",
+    "start": "node init && node server.js",
     "lint": "eslint"
   },
   "dependencies": {
